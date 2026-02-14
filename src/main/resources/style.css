@@ -1,0 +1,25 @@
+.label{
+    -fx-text-fill: blue;
+    -fx-rotate: 90;
+}
+.circle{
+    -fx-fill: green;
+}
+
+.rectangle{
+    -fx-fill: red;
+    -fx-translate-x: 50px;
+    -fx-stroke-width: 5px;
+}
+.line{
+    -fx-stroke-width: 5px;
+    -fx-rotate: 45;
+    -fx-scale-x: 1.5;
+}
+.button{
+    -fx-background-color: orange;
+    -fx-font-size: x-large;
+    -fx-text-fill: white;
+    -fx-border-color: blue;
+    -fx-border-width: 5px;
+}
